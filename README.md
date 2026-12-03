@@ -1252,3 +1252,12 @@ JuliusBrussee for the original base.
 ## License
 
 MIT © Imdeadpool
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=opencue%2Fcolony&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/colony&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/colony" src="https://api.star-history.com/svg?repos=opencue/colony&amp;type=Date">
+  </picture>
+</a>
